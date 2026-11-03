@@ -411,3 +411,18 @@
 .portfolio-section {
   gap: 24px;
 }
+.VIEW-ALL-button {
+  justify-content: center;
+  background-color: #000000;
+  display: flex;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  border: 1px solid #5221e6;
+  padding: 24px 32px 24px 32px;
+  gap: 10px;
+  align-items: center;
+  margin: 91px 0 0 0;
+}
