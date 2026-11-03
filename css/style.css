@@ -397,9 +397,17 @@
 
 .card-portfolio-image {
   background-color: #181823;
+  margin-bottom: 24px;
 }
 
 .portfolio-img {
   width: 100%;
   object-fit: cover;
+}
+.card-text-wrapper {
+  padding: 24px;
+}
+
+.portfolio-section {
+  gap: 24px;
 }
