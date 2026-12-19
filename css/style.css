@@ -427,7 +427,44 @@
   margin: 91px 0 0 0;
   width: 247px;
 }
-.button-container {
+
+.Dribbble-section {
+  background-color: #000000;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  padding: 120px 182 40px;
+}
+
+.Dribbble-image-container img {
+  display: block;
+  width: 100%;
+  max-width: 1076px;
+  max-height: 640px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+.Dribbble-text {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  color: #8491a0;
+  letter-spacing: 0%;
+  width: 636px;
+  display: block;
+  border: 1px;
+  word-spacing: normal;
+}
+.a-Dribbble-Link {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0%;
+  margin-bottom: 40px;
+}
+.Dribebble-title {
+  color: #ffffff;
+  font-size: 55px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding: 120px 182px;
 }
